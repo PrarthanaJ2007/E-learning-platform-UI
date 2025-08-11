@@ -1,0 +1,213 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>LearnX - Courses</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>📘 LearnX</h1>
+    <nav>
+      <a href="index.html">Courses</a>
+      <a href="#">Profile</a>
+    </nav>
+  </header>
+
+  <main class="main">
+    <h2>Available Courses</h2>
+    <div class="course-grid">
+      <div class="course-card">
+        <iframe width="50" height="35" src="https://www.youtube.com/embed/FYErehuSuuw?si=RHsFW5WhOC7hq4N-" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <h3>Web Development</h3>
+        <p>Instructor: Agnel John</p>
+        <a href="course.html" class="btn">View Course</a>
+      </div>
+
+      <div class="course-card">
+       <iframe width="50" height="35" src="https://www.youtube.com/embed/m67-bOpOoPU?si=G1JfR-mOzX1f1CSz" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> 
+        <h3>Python Programming</h3>
+        <p>Instructor: Agnel John</p>
+        <a href="course.html" class="btn">View Course</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">© 2025 LearnX Inc.</footer>
+</body>
+</html>
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Course - Web Development</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>📘 LearnX</h1>
+    <nav>
+      <a href="index.html">Back to Courses</a>
+    </nav>
+  </header>
+
+  <main class="main">
+    <h2>Web Development Bootcamp</h2>
+    <div class="video-container">
+      <iframe width="530" height="315" src="https://www.youtube.com/embed/FYErehuSuuw?si=RHsFW5WhOC7hq4N-" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    <section class="progress-section">
+      <label for="progress">Progress:</label>
+      <progress id="progress" value="45" max="100"></progress>
+      <span id="progress-value">45%</span>
+      <button onclick="increaseProgress()" class="btn">Mark as Complete</button>
+    </section>
+    <section class="modules">
+      <h2>Modules</h2>
+      <ul>
+        <li>✅ Introduction</li>
+        <li>✅ HTML Basics</li>
+        <li>🔲 CSS Essentials</li>
+        <li>🔲 JavaScript Basics</li>
+      </ul>
+    </section>
+    <h3>Python Programming Bootcamp</h3>
+    <div class="video-container">
+      <iframe width="530" height="315" src="https://www.youtube.com/embed/m67-bOpOoPU?si=G1JfR-mOzX1f1CSz" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    
+
+
+    <section class="progress-section">
+      <label for="progress">Progress:</label>
+      <progress id="progress" value="45" max="100"></progress>
+      <span id="progress-value">45%</span>
+      <button onclick="increaseProgress()" class="btn">Mark as Complete</button>
+    </section>
+
+    <section class="modules">
+      <h3>Modules</h3>
+      <ul>
+        <li>✅ Introduction</li>
+        <li>✅ Python Basics</li>
+        <li>🔲 Data Structures</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">© 2025 LearnX Inc.</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #90b7df;
+  color: #211515;
+}
+
+.header {
+  background-color: #e481c9;
+  color: white;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header nav a {
+  color: #0e141e;
+  margin-left: 1rem;
+  text-decoration: none;
+}
+
+.main {
+  padding: 2rem;
+}
+
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1.5rem;
+}
+
+.course-card {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.course-card img {
+  width: 100%;
+  border-radius: 4px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  background: #007bff;
+  color: white;
+  border: none;
+  text-decoration: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.video-container {
+  margin: 2rem 0;
+}
+
+.progress-section {
+  margin-bottom: 2rem;
+}
+
+.modules ul {
+  list-style: none;
+  padding: 0;
+}
+
+.modules li {
+  padding: 0.5rem 0;
+}
+
+.footer {
+  text-align: center;
+  padding: 1rem;
+  background: #2d3e50;
+  color: white;
+}
+
+
+
+
+
+function increaseProgress() {
+  const progress = document.getElementById('progress');
+  const progressValue = document.getElementById('progress-value');
+
+  let currentValue = parseInt(progress.value);
+  if (currentValue < 100) {
+    currentValue += 10;
+    progress.value = currentValue;
+    progressValue.textContent = `${currentValue}%`;
+  } else {
+    alert("You’ve completed this course!");
+  }
+}
+
